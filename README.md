@@ -1,6 +1,6 @@
-# 🧭 Project Priority Matrix (Excel)
+# Project Priority Matrix (Excel)
 
-## 📌 Goal
+## Goal
 The **Project Priority Matrix** helps teams **identify and rank projects** based on three critical factors:  
 - **Feasibility** – How practical and achievable a project is.  
 - **Impact** – The level of benefit or value the project provides.  
@@ -10,7 +10,7 @@ By combining these criteria, this tool visually highlights which projects offer 
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 ### 1. Input Criteria
 Each project is rated on a **1–10 scale** for:
@@ -52,7 +52,7 @@ Each bubble represents a project.
 
 ---
 
-## 🧮 How to Add New Projects
+## How to Add New Projects
 1. Open the **Data** sheet in Excel.  
 2. Add a new column for each project (e.g., *Project 9*).  
 3. Enter Feasibility, Impact, and Size scores (1–10).  
@@ -62,7 +62,7 @@ Each bubble represents a project.
 
 ---
 
-## 📊 Interpretation Guide
+## Interpretation Guide
 
 | Priority Level | Description | Action |
 |----------------|--------------|--------|
@@ -73,7 +73,7 @@ Each bubble represents a project.
 
 ---
 
-## 🧰 Technologies Used
+## Technologies Used
 - **Microsoft Excel**
   - Bubble Chart for 3D visualization  
   - Named Ranges and Dynamic Tables  
@@ -82,7 +82,7 @@ Each bubble represents a project.
 
 ---
 
-## 🧩 Version & Maintenance
+## Version & Maintenance
 - **Version:** 1.0  
 - **Last Updated:** October 2025  
 - **File:** `Project_Priority_Matrix.xlsx`  
@@ -94,7 +94,7 @@ Future enhancements could include:
 
 ---
 
-## 📖 License
+## License
 This template is free for personal and internal organizational use.  
 Attribution is appreciated if redistributed or modified.
 
